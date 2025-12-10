@@ -1,0 +1,24 @@
+{
+  "type": "module",
+  "devDependencies": {
+    "@tsconfig/bases": "^1.0.16",
+    "typescript": "^5.9.3"
+  },
+  "name": "dash-cli",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kevindurb/dash-cli.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kevindurb/dash-cli/issues"
+  },
+  "homepage": "https://github.com/kevindurb/dash-cli#readme"
+}
