@@ -2,6 +2,7 @@
   "type": "module",
   "devDependencies": {
     "@tsconfig/bases": "^1.0.16",
+    "@types/node": "^24.10.2",
     "typescript": "^5.9.3"
   },
   "name": "dash-cli",
@@ -20,5 +21,8 @@
   "bugs": {
     "url": "https://github.com/kevindurb/dash-cli/issues"
   },
-  "homepage": "https://github.com/kevindurb/dash-cli#readme"
+  "homepage": "https://github.com/kevindurb/dash-cli#readme",
+  "dependencies": {
+    "ts-pattern": "^5.9.0"
+  }
 }
